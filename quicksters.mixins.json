@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "package": "br.quicksters.mixin",
+  "mixins": [
+    "BlockStateBaseMixin",
+    "EntityMixin",
+    "ProjectileMixin",
+    "LivingEntityMixin",
+    "LevelMixin"
+  ]
+}

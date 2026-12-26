@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "package": "br.quicksters.client.mixin",
+  "client": [
+    "ScrollWheelHandlerMixin",
+    "LocalPlayerMixin",
+    "AbstractClientPlayerMixin",
+    "LivingEntityRendererMixin",
+    "LevelExtractorMixin",
+    "SoundEngineMixin"
+  ]
+}

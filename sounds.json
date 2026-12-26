@@ -1,0 +1,42 @@
+{
+  "vibration": {
+    "sounds": [
+      "quicksters:vibration"
+    ]
+  },
+  "wind": {
+    "sounds": [
+      "quicksters:wind"
+    ]
+  },
+  "quickmind": {
+    "sounds": [
+      "quicksters:quickmind"
+    ]
+  },
+  "rewind": {
+    "sounds": [
+      "quicksters:rewind"
+    ]
+  },
+  "quickmind_start": {
+    "sounds": [
+      "quicksters:quickmind_start"
+    ]
+  },
+  "quickmind_end": {
+    "sounds": [
+      "quicksters:quickmind_end"
+    ]
+  },
+  "dodge": {
+    "sounds": [
+      "quicksters:dodge"
+    ]
+  },
+  "boom": {
+    "sounds": [
+      "quicksters:boom"
+    ]
+  }
+}

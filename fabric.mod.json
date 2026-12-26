@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "quicksters",
+	"version": "${version}",
+	"name": "Quicksters",
+	"description": "Velocidade, vibração molecular, Quickmind e viagem no tempo. Para se divertir sozinho ou com amigos.",
+	"license": "MIT",
+	"icon": "assets/quicksters/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["br.quicksters.Quicksters"],
+		"client": ["br.quicksters.client.QuickstersClient"]
+	},
+	"mixins": [
+		"quicksters.mixins.json",
+		{ "config": "quicksters.client.mixins.json", "environment": "client" }
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
