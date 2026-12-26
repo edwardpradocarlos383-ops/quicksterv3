@@ -15,8 +15,11 @@ jobs:
           gradle-version: '9.9.4'
       - name: compilar
         run: |
-          unzip -q quicksters.zip -d extraido
-          cd extraido/quicksters
+          echo "Arquivos no repositorio:"; ls -la
+          zip="$(find . -name '*.zip' | head -n 1)"
+          if [ -z "$zip" ]; then echo "error: nenhum arquivo .zip no repositorio"; exit 1; fi
+          unzip -q "$zip" -d extraido
+          cd "$(dirname "$(find extraido -name build.gradle | head -n 1)")"
           gradle build --no-daemon
           unzip -l build/libs/*.jar | grep br/quicksters/Quicksters.class
           mkdir -p "$GITHUB_WORKSPACE/saida"
